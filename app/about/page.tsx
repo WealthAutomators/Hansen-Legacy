@@ -30,7 +30,7 @@ export default function AboutPage() {
               considered — practical enough for real life, beautiful enough to keep close.
             </p>
             <p className="mt-4">
-              Based in {company.address.city}, {company.address.state}, we curate a broad marketplace spanning
+              We curate a broad marketplace spanning
               home, kitchen, technology, beauty, family, outdoor, and more. Every piece is selected for
               usefulness, quality, and lasting appeal — so shopping feels calm, not overwhelming.
             </p>
