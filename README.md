@@ -5,7 +5,6 @@ Modern heritage marketplace — timeless American catalog design for everyday li
 **Tagline:** Everyday, Done Better.
 
 **Contact:** hansenlegacyllc@gmail.com  
-**Address:** 7470 TANYARD KNOLL LN, GLENBURNIE, MD 21060
 
 ## Stack
 
